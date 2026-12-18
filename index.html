@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff5ef">
+<title>Te amo Mía Guadalupe</title>
+<meta name="description" content="25 sorpresas de Ángel para Mía Guadalupe.">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:radial-gradient(ellipse at top,#fffdf9,#fff0e9);
+  color:#4b303a;
+  font-family:Georgia,serif;
+  min-height:100vh;
+}
+
+details>summary{
+  list-style:none;
+  cursor:pointer;
+  outline-offset:5px;
+}
+
+summary::-webkit-details-marker{display:none}
+
+.portada{
+  min-height:100vh;
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  padding:32px 24px;
+  text-align:center;
+}
+
+.hero{
+  width:100%;
+  max-width:600px;
+  border:1px solid #d4ae9c;
+  border-radius:20px;
+  padding:46px 20px;
+  box-shadow:0 10px 45px #b878661d;
+  background:#fff9f4;
+}
+
+.sobre{
+  width:230px;
+  max-width:90%;
+  height:155px;
+  margin:10px auto 30px;
+  position:relative;
+  border-radius:6px;
+  background:#d88c9e;
+  box-shadow:0 14px 20px #963e572a;
+  overflow:hidden;
+}
+
+.sobre::before,.sobre::after{
+  content:"";
+  position:absolute;
+  inset:0;
+}
+
+.sobre::before{
+  background:linear-gradient(120deg,#f3bac5,#e4a2b0);
+  clip-path:polygon(0 0,100% 0,50% 65%);
+  z-index:2;
+}
+
+.sobre::after{
+  background:#edacb8;
+  clip-path:polygon(0 100%,50% 40%,100% 100%);
+  z-index:1;
+}
+
+.sello{
+  position:absolute;
+  z-index:3;
+  top:45%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  border-radius:50%;
+  background:#9a3e58;
+  color:#ffe4e8;
+  width:47px;
+  height:47px;
+  display:grid;
+  place-items:center;
+  border:3px double #db98a9;
+  font-size:25px;
+}
+
+h1{
+  font-weight:400;
+  font-size:clamp(2.7rem,10vw,5rem);
+  line-height:1;
+  letter-spacing:-.05em;
+  margin:12px 0;
+}
+
+h1 em{
+  color:#973e57;
+  display:block;
+  font-size:.66em;
+  margin-top:9px;
+  line-height:1.12;
+}
+
+.kicker{
+  font:600 12px system-ui,sans-serif;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:#916b69;
+}
+
+.sub{
+  font:400 16px/1.65 system-ui,sans-serif;
+  color:#745a58;
+  max-width:390px;
+  margin:19px auto;
+}
+
+.aceptar{
+  display:inline-block;
+  background:#923b53;
+  color:#fff;
+  border-radius:8px;
+  padding:15px 25px;
+  font:650 16px system-ui,sans-serif;
+}
+
+.regresar{
+  display:none;
+  padding:17px 20px;
+  font:600 15px system-ui,sans-serif;
+  color:#963f55;
+  max-width:850px;
+  margin:auto;
+}
+
+#regalo[open]>.portada{
+  display:block;
+  min-height:0;
+  padding:0;
+  text-align:left;
+}
+
+#regalo[open]>.portada .hero{display:none}
+#regalo[open]>.portada .regresar{display:block}
+
+main{
+  max-width:850px;
+  margin:auto;
+  padding:10px 18px 40px;
+  text-align:center;
+  animation:entrada .45s ease;
+}
+
+@keyframes entrada{
+  from{opacity:0;transform:translateY(9px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+h2{
+  font-size:clamp(2.4rem,8vw,4.2rem);
+  font-weight:400;
+  line-height:1;
+  letter-spacing:-.04em;
+  margin:15px 0;
+}
+
+h2 em{color:#923b53;font-weight:400}
+
+#progreso{
+  font:600 14px system-ui,sans-serif;
+  color:#806561;
+  margin:24px 0;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:9px;
+}
+
+.dia{
+  background:#f0d7b8;
+  border:1px solid #cba787;
+  border-radius:7px;
+  overflow:hidden;
+  color:#66453f;
+  box-shadow:0 3px 9px #69493513;
+}
+
+.dia:nth-child(4n+2){
+  background:#923b53;
+  color:#fff7ec;
+  border-color:#923b53;
+}
+
+.dia:nth-child(4n+3){
+  background:#dce6d8;
+  color:#315949;
+  border-color:#b4c6b2;
+}
+
+.dia:nth-child(4n+4){
+  background:#f1cbd2;
+  color:#7f3c51;
+  border-color:#d4a3ac;
+}
+
+.dia>summary{
+  aspect-ratio:1/1.12;
+  position:relative;
+  display:grid;
+  place-content:center;
+  gap:5px;
+  font-size:clamp(1.45rem,6vw,2.5rem);
+  text-align:center;
+  background:
+  linear-gradient(145deg,transparent 49.5%,#83604b25 50%,transparent 50.8%),
+  linear-gradient(35deg,transparent 49.5%,#83604b25 50%,transparent 50.8%);
+}
+
+.dia>summary small{
+  display:block;
+  font:600 12px system-ui,sans-serif;
+}
+
+.dia.bloqueado{
+  background:#eee4da;
+  color:#9b8b7d;
+  border-color:#d7c8b9;
+}
+
+.dia.abierta{
+  background:#dce8da;
+  color:#385e4b;
+  border-color:#acc1a5;
+}
+
+.dia.hoy{
+  outline:3px solid #b47f59;
+  outline-offset:1px;
+}
+
+.dia[open]{
+  grid-column:1/-1;
+  background:#fffcf7;
+  color:#4b303a;
+  border-color:#d4ae9c;
+}
+
+.dia[open]>summary{
+  aspect-ratio:auto;
+  display:block;
+  padding:13px;
+  background:#f6e7e2;
+  font-size:1.45rem;
+}
+
+.dia[open]>summary small{
+  display:inline;
+  margin-left:10px;
+}
+
+.carta{
+  padding:20px 24px 26px;
+  font-size:19px;
+  line-height:1.6;
+  white-space:pre-line;
+  overflow-wrap:anywhere;
+}
+
+.carta h3{
+  font-weight:400;
+  font-size:27px;
+  color:#923b53;
+  margin:0 0 10px;
+  line-height:1.15;
+}
+
+.carta p{margin:0}
+
+.firma{
+  display:block;
+  font-size:16px;
+  color:#923b53;
+  margin-top:14px;
+  font-style:italic;
+}
+
+.acciones{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  margin-top:15px;
+  white-space:normal;
+}
+
+.acciones button{
+  background:#923b53;
+  color:white;
+  border:0;
+  padding:10px 13px;
+  border-radius:20px;
+  font:600 14px system-ui,sans-serif;
+  cursor:pointer;
+}
+
+.acciones button.elegido{background:#3c604b}
+
+.respuesta{
+  display:block;
+  margin-top:12px;
+  font:500 15px system-ui,sans-serif;
+  color:#805966;
+  white-space:normal;
+}
+
+footer{
+  padding:30px 0;
+  font-style:italic;
+  color:#923b53;
+  line-height:1.5;
+}
+
+@media(min-width:640px){
+  .grid{gap:13px}
+  .dia>summary{aspect-ratio:1.1}
+}
+
+@media(prefers-reduced-motion:reduce){
+  main{animation:none}
+}
+</style>
+</head>
+
+<body>
+
+<details id="regalo">
+
+<summary class="portada">
+
+<div class="hero">
+
+<p class="kicker">De Ángel · Navidad 2026</p>
+
+<div class="sobre">
+<span class="sello">♥</span>
+</div>
+
+<h1>Te amo, <em>Mía Guadalupe.</em></h1>
+
+<p class="sub">
+25 pedacitos de mi corazón, guardados especialmente para ti.
+</p>
+
+<span class="aceptar">Aceptar mi regalo ♥</span>
+
+</div>
+
+<div class="regresar">‹ Volver a tu regalo</div>
+
+</summary>
+
+<main>
+
+<p class="kicker">Diciembre de 2026</p>
+
+<h2>Feliz Navidad,<br><em>mi amor.</em></h2>
+
+<p class="sub">
+Abre una cartita y descubre un poquito de nosotros.
+</p>
+
+<p id="progreso">0 de 25 sorpresas abiertas</p>
+
+<div class="grid">
+
+<details class="dia" data-dia="1">
+<summary>01<small>♥</small></summary>
+<div class="carta">
+<h3>💌 El comienzo de algo bonito</h3>
+<p>Amor, este diciembre quiero darte un detallito cada día. No porque tenga que hacerlo, sino porque me nace consentirte y recordarte lo mucho que me importas.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="2">
+<summary>02<small>♥</small></summary>
+<div class="carta">
+<h3>✨ Tus ojitos</h3>
+<p>Si me preguntaras qué fue lo primero que me gustó de ti, te diría que tus ojitos y tu sonrisa. Pero lo que más me enamora es lo bonita que eres por dentro.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="3">
+<summary>03<small>♥</small></summary>
+<div class="carta">
+<h3>🏫 Donde comenzó todo</h3>
+<p>¿Quién diría que dos personas que se conocieron en el CBTIS terminarían compartiendo tantos momentos? Me alegra muchísimo que la vida nos haya cruzado.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="4">
+<summary>04<small>♥</small></summary>
+<div class="carta">
+<h3>🌷 Una cosa que adoro de ti</h3>
+<p>Me encanta tu forma de ser, tus ocurrencias, tu manera de hacerme reír y cómo cualquier conversación contigo se convierte en algo bonito.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="5">
+<summary>05<small>♥</small></summary>
+<div class="carta">
+<h3>🎟️ Vale por un abrazo</h3>
+<p>Canjeable por un abrazo de esos que duran mucho y que hacen que se te olvide el resto del mundo. Tienes derecho a pedirlo cuando quieras.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="6">
+<summary>06<small>♥</small></summary>
+<div class="carta">
+<h3>🧺 Nuestro picnic</h3>
+<p>Todavía recuerdo aquel picnic que te preparé antes de tu cumpleaños. Qué bonito fue volver a coincidir contigo y tener la oportunidad de hacerte sonreír.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="7">
+<summary>07<small>♥</small></summary>
+<div class="carta">
+<h3>☀️ Buenos días, amorcito</h3>
+<p>Si pudiera regalarte algo cada mañana, sería una razón para sonreír. Espero que hoy te vaya muy bien, mi niña hermosa. Cuídate mucho.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="8">
+<summary>08<small>♥</small></summary>
+<div class="carta">
+<h3>🎬 Una cita para los dos</h3>
+<p>Hagamos un plan juntos. Tú eliges y yo me encargo de lo demás. ¿Qué se te antoja más?</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="9">
+<summary>09<small>♥</small></summary>
+<div class="carta">
+<h3>🌙 Mi parte favorita del día</h3>
+<p>De todas las cosas que hago durante el día, hablar contigo es de mis favoritas. Hasta cuando estoy ocupado, encuentro un ratito para pensar en ti.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="10">
+<summary>10<small>♥</small></summary>
+<div class="carta">
+<h3>💗 Un corazón escondido</h3>
+<p>Te escondí un corazoncito en uno de estos regalos. ¿Puedes encontrarlo, amor?</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="11">
+<summary>11<small>♥</small></summary>
+<div class="carta">
+<h3>🌅 Para ti, un atardecer</h3>
+<p>Cada vez que veo un atardecer bonito, me dan ganas de dedicártelo. Porque hay cosas tan bonitas que automáticamente me hacen pensar en ti.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="12">
+<summary>12<small>♥</small></summary>
+<div class="carta">
+<h3>🫶 Gracias por estar</h3>
+<p>Gracias por tus palabras, por alegrarte de mis logros y por estar ahí. En serio valoro mucho ese cariño que me has dado.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="13">
+<summary>13<small>♥</small></summary>
+<div class="carta">
+<h3>☕ Vale por algo rico</h3>
+<p>Este vale incluye tu antojito favorito, una plática sin prisas y toda mi atención. Tú dime cuándo lo hacemos.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="14">
+<summary>14<small>♥</small></summary>
+<div class="carta">
+<h3>🎳 Mis recuerdos contigo</h3>
+<p>El cine, el boliche, las salidas y esas veces en las que el plan más sencillo termina siendo especial. Me gusta recordar todo eso, porque lo viví contigo.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="15">
+<summary>15<small>♥</small></summary>
+<div class="carta">
+<h3>🌸 Lo que quiero que sepas</h3>
+<p>No tienes que hacer nada extraordinario para gustarme. Simplemente sé tú, amor. Eso es exactamente lo que me gusta de ti.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="16">
+<summary>16<small>♥</small></summary>
+<div class="carta">
+<h3>💫 Volver a encontrarnos</h3>
+<p>Estoy agradecido de que hayamos vuelto a coincidir. Me gusta la forma en que nos hemos acercado y todo lo bonito que vamos construyendo, sin dejar de ser nosotros.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia" data-dia="17">
+<summary>17<small>♥</small></summary>
+<div class="carta">
+<h3>🤍 Hoy te elijo</h3>
+<p>Hoy quería recordarte que me importas muchísimo. Me gusta saber de ti, verte feliz y tenerte cerquita. Ojalá nos queden muchísimos recuerdos por compartir.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</div>
+</details>
+
+<details class="dia bloqueado" data-dia="18">
+<summary>18<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 18 de diciembre. ♥</p>
+</div>
+<template>
+<h3>🧸 Cuando necesites un abrazo</h3>
+<p>Si algún día te sientes cansada o triste, no tienes que fingir que todo está bien conmigo. Quiero que sepas que puedes contar conmigo y que me importa cómo te sientes.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="19">
+<summary>19<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 19 de diciembre. ♥</p>
+</div>
+<template>
+<h3>💭 Un deseo para nosotros</h3>
+<p>Mi deseo es que sigamos haciendo planes, riéndonos de nuestras tonterías y encontrando tiempo el uno para el otro. Sin prisas, pero con mucho cariño.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="20">
+<summary>20<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 20 de diciembre. ♥</p>
+</div>
+<template>
+<h3>🎧 Nuestra canción</h3>
+<p>Quiero que elijamos una canción que nos recuerde a nosotros. La próxima vez que estemos juntos, me dices cuál te gustaría dedicarme. Yo también elegiré una para ti.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="21">
+<summary>21<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 21 de diciembre. ♥</p>
+</div>
+<template>
+<h3>🍝 Una cita sin reloj</h3>
+<p>Vale por una salida en la que podamos comer algo rico, reírnos y disfrutar de nuestra compañía sin andar viendo la hora.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="22">
+<summary>22<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 22 de diciembre. ♥</p>
+</div>
+<template>
+<h3>🎄 Ya casi es Navidad</h3>
+<p>Esta temporada es muy bonita, pero compartirla contigo la hace todavía más especial. Gracias por ser parte de mis días, amor.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="23">
+<summary>23<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 23 de diciembre. ♥</p>
+</div>
+<template>
+<h3>💖 Un día muy bonito</h3>
+<p>Hoy quiero recordarte lo especial que eres para mí. Disfruta mucho tu día, preciosa. Ojalá guardemos otro recuerdo bonito juntos.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="24">
+<summary>24<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 24 de diciembre. ♥</p>
+</div>
+<template>
+<h3>💞 Ahora sí, mi novia</h3>
+<p>Ayer fue un día que voy a guardar siempre en mi corazón. Qué bonito poder decir hoy que eres mi novia, amor. Gracias por darme la oportunidad de escribir esta nueva etapa contigo. Quiero seguir conquistándote, cuidarte, hacerte reír y llenar nuestra historia de momentos bonitos. Feliz Nochebuena, mi niña hermosa. Te amo.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+<details class="dia bloqueado" data-dia="25">
+<summary>25<small>🔒</small></summary>
+<div class="carta">
+<h3>Todavía no, amor 🔒</h3>
+<p>Se abre el 25 de diciembre. ♥</p>
+</div>
+<template>
+<h3>🎄 Nuestra primera Navidad como novios</h3>
+<p>Feliz Navidad, mi amor. De todos los regalos que pude recibir este año, uno de los más bonitos es poder compartir esta Navidad contigo y llamarte mi novia.
+
+Quién diría que aquella niña que conocí en el CBTIS se convertiría en alguien tan especial para mí. Espero que esta sea la primera de muchísimas Navidades juntos, llenas de aventuras, risas y amor. Gracias por ser tú y por estar en mi vida. Te amo hoy, mañana y siempre, Mía.</p>
+<span class="firma">Con amor, Ángel ♥</span>
+</template>
+</details>
+
+</div>
+
+<footer>
+♥<br>
+Te amo hoy, mañana y siempre.
+</footer>
+
+<noscript>
+<p class="sub">
+Las cartas disponibles puedes abrirlas sin JavaScript. Para desbloquear las siguientes fechas automáticamente, activa JavaScript en tu navegador.
+</p>
+</noscript>
+
+</main>
+</details>
+
+<script>
+(function(){
+
+var clave='mia-guadalupe-adviento-nuevo-2026';
+var abiertas=[];
+var elecciones={};
+
+try{
+  var guardado=JSON.parse(localStorage.getItem(clave)||'{}');
+  abiertas=Array.isArray(guardado.abiertas)?guardado.abiertas:[];
+  elecciones=guardado.elecciones||{};
+}catch(e){}
+
+var dias=[].slice.call(document.querySelectorAll('.dia'));
+
+function guardar(){
+  try{
+    localStorage.setItem(clave,JSON.stringify({
+      abiertas:abiertas,
+      elecciones:elecciones
+    }));
+  }catch(e){}
+}
+
+function fecha(){
+  try{
+    var p=new Intl.DateTimeFormat('en-CA',{
+      timeZone:'America/Mexico_City',
+      year:'numeric',
+      month:'numeric',
+      day:'numeric'
+    }).formatToParts(new Date());
+
+    var v={};
+
+    p.forEach(function(x){
+      v[x.type]=Number(x.value);
+    });
+
+    return v;
+
+  }catch(e){
+    var d=new Date();
+    return {
+      year:d.getFullYear(),
+      month:d.getMonth()+1,
+      day:d.getDate()
+    };
+  }
+}
+
+function permitido(n){
+  var f=fecha();
+
+  return f.year>2026||
+  (f.year===2026&&f.month===12&&f.day>=n);
+}
+
+function actualizar(){
+
+  var f=fecha();
+
+  dias.forEach(function(d){
+
+    var n=Number(d.getAttribute('data-dia'));
+    var listo=permitido(n);
+    var leida=abiertas.indexOf(n)!==-1;
+    var carta=d.querySelector('.carta');
+    var t=d.querySelector('template');
+
+    d.classList.toggle('bloqueado',!listo);
+    d.classList.toggle('abierta',leida&&listo);
+    d.classList.toggle(
+      'hoy',
+      f.year===2026&&f.month===12&&f.day===n
+    );
+
+    d.querySelector('small').textContent=
+      !listo?'🔒':leida?'✓':'♥';
+
+    if(listo&&t&&!d.hasAttribute('data-revelada')){
+      carta.innerHTML=t.innerHTML;
+      d.setAttribute('data-revelada','1');
+    }
+
+  });
+
+  document.getElementById('progreso').textContent=
+  abiertas.length+' de 25 sorpresas abiertas';
+
+  if(permitido(21)){
+    actividad(21,['Guardar mi vale'],'vale');
+  }
+}
+
+dias.forEach(function(d){
+
+  d.addEventListener('toggle',function(){
+
+    if(!d.open)return;
+
+    dias.forEach(function(otro){
+      if(otro!==d&&otro.open){
+        otro.open=false;
+      }
+    });
+
+    var n=Number(d.getAttribute('data-dia'));
+
+    if(permitido(n)&&abiertas.indexOf(n)===-1){
+      abiertas.push(n);
+      guardar();
+    }
+
+    actualizar();
+
+  });
+
+});
+
+function actividad(n,opciones,tipo){
+
+  var d=dias[n-1];
+  var c=d.querySelector('.carta');
+
+  if(c.querySelector('.acciones'))return;
+
+  var grupo=document.createElement('div');
+  var respuesta=document.createElement('span');
+
+  grupo.className='acciones';
+  respuesta.className='respuesta';
+
+  opciones.forEach(function(texto,i){
+
+    var b=document.createElement('button');
+
+    b.type='button';
+    b.textContent=texto;
+
+    if(elecciones[n]===i){
+      b.className='elegido';
+    }
+
+    b.onclick=function(){
+
+      if(!permitido(n))return;
+
+      if(tipo==='juego'&&i!==1){
+        respuesta.textContent=
+          'Casi, amor. Intenta otro regalo.';
+        return;
+      }
+
+      elecciones[n]=i;
+      guardar();
+
+      Array.prototype.forEach.call(
+        grupo.children,
+        function(x){x.className='';}
+      );
+
+      b.className='elegido';
+
+      respuesta.textContent=
+        tipo==='juego'
+        ?'¡Encontraste mi corazón! Ese ya lo tienes tú.'
+        :tipo==='vale'
+        ?'Vale guardado. Enséñamelo cuando quieras canjearlo.'
+        :'¡Me encanta! Cuando nos veamos me dices qué elegiste.';
+
+    };
+
+    grupo.appendChild(b);
+
+  });
+
+  c.appendChild(grupo);
+  c.appendChild(respuesta);
+
+}
+
+actualizar();
+
+actividad(5,['Guardar mi vale'],'vale');
+actividad(8,['Cine 🍿','Boliche 🎳','Cenita 🕯️'],'cita');
+actividad(10,['🎁','🎁','🎁'],'juego');
+actividad(13,['Guardar mi vale'],'vale');
+
+setInterval(actualizar,60000);
+
+})();
+</script>
+
+</body>
+</html>
